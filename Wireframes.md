@@ -8,6 +8,6 @@ Splash Page - Middle (Tasks)
 <img width="1265" alt="Screen Shot 2022-12-20 at 4 09 41 PM" src="https://user-images.githubusercontent.com/107960217/208776371-0d694611-5f42-4bad-85bf-33184357767d.png">
 
 Splash Page - Bottom (Reviews)
-<img width="1188" alt="Screen Shot 2022-12-20 at 4 07 35 PM" src="https://user-images.githubusercontent.com/107960217/208776511-84d619de-f0e6-4825-a294-5a22f558ca88.png">
+<img width="1271" alt="Screen Shot 2022-12-20 at 4 12 40 PM" src="https://user-images.githubusercontent.com/107960217/208776917-93d902a5-0e32-45d8-8edc-a9a365319908.png">
 
 
