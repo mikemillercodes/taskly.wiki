@@ -1,5 +1,5 @@
 Signup / Login Modals
-<img width="818" alt="Screen Shot 2022-12-20 at 4 04 31 PM" src="https://user-images.githubusercontent.com/107960217/208775688-37289c3e-4045-4923-a325-d2fc81c99700.png">
+<img width="1453" alt="Screen Shot 2022-12-20 at 5 58 03 PM" src="https://user-images.githubusercontent.com/107960217/208789498-399a14bf-6253-4e2e-b886-91aa9738a194.png">
 
 Splash Page (Top)
 ![image](https://user-images.githubusercontent.com/107960217/208788827-80cfe71d-9070-4035-b962-3aa37788a699.png)
